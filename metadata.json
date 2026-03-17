@@ -1,0 +1,5 @@
+{
+  "name": "Ludo Master",
+  "description": "A fully functional 15x15 grid-based Ludo game with real-time piece movement and standard rules.",
+  "requestFramePermissions": []
+}
